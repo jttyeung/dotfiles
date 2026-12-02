@@ -28,17 +28,19 @@ casks = [
 
 # Only installed when the "work" flag is true (see .chezmoi.toml.tmpl).
 [packages.work]
-taps = ["danielfoehrkn/switch"]
+taps = ["danielfoehrkn/switch", "docker/tap"]
 brews = [
     "danielfoehrkn/switch/switch",
     "gitleaks",
     "glab",
     "kubectx",
     "liquibase",
+    "whisper.cpp",
 ]
 casks = [
     "codex",
     "docker-desktop",
+    "docker/tap/sbx",
     "postman",
 ]
 

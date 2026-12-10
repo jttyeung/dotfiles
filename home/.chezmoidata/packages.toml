@@ -33,8 +33,10 @@ brews = [
     "danielfoehrkn/switch/switch",
     "gitleaks",
     "glab",
+    "grype",
     "kubectx",
     "liquibase",
+    "trivy",
     "whisper.cpp",
 ]
 casks = [
